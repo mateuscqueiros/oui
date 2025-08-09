@@ -69,6 +69,6 @@ export const OUI_THEMES: OUI_THEME[] = [
 ];
 
 /* OUI -> EUI Aliases */
-export interface EUI_THEME extends OUI_THEME { }
+export interface EUI_THEME extends OUI_THEME {}
 export const EUI_THEMES = OUI_THEMES;
 /* End of Aliases */

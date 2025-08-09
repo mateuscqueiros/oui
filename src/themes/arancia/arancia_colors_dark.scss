@@ -12,46 +12,46 @@
 @import 'global_styling/functions/index';
 
 // These colors stay the same no matter the theme
-$ouiColorGhost: #f2f4f7;
-$ouiColorInk: #1a0d0b;
+$ouiColorGhost: #F2F4F7;
+$ouiColorInk: #1A0D0B;
 
 // Core
-$ouiColorPrimary: #f2382c;
-$ouiColorSecondary: #d98b1f;
-$ouiColorAccent: #ff7b72;
+$ouiColorPrimary: #F2382C;
+$ouiColorSecondary: #D98B1F;
+$ouiColorAccent: #FF7B72;
 
 // Status
-$ouiColorSuccess: #2ca34b;
-$ouiColorWarning: #ffb84d;
-$ouiColorDanger: #b81e24;
+$ouiColorSuccess: #2CA34B;
+$ouiColorWarning: #FFB84D;
+$ouiColorDanger: #B81E24;
 
 // Grays
-$ouiColorEmptyShade: #1b1a19;
-$ouiColorLightestShade: #2a2625;
-$ouiColorLightShade: #3d3836;
-$ouiColorMediumShade: #6a615e;
-$ouiColorDarkShade: #9e918d;
-$ouiColorDarkestShade: #e6e0de;
-$ouiColorFullShade: #ffffff;
+$ouiColorEmptyShade: #1B1A19;
+$ouiColorLightestShade: #2A2625;
+$ouiColorLightShade: #3D3836;
+$ouiColorMediumShade: #6A615E;
+$ouiColorDarkShade: #9E918D;
+$ouiColorDarkestShade: #E6E0DE;
+$ouiColorFullShade: #FFF;
 
 // Backgrounds
-$ouiPageBackgroundColor: #1b1a19;
-$ouiColorHighlight: #ff7b72;
+$ouiPageBackgroundColor: #1B1A19;
+$ouiColorHighlight: #FF7B72;
 
 // CodeBlock
-$ouiCodeBlockCommentShade: #9e918d;
-$ouiCodeBlockStringShade: #ff9a8b;
-$ouiCodeBlockNameShade: #ff7b72;
-$ouiCodeBlockNumberShade: #f2d479;
-$ouiCodeBlockKeywordShade: #ffb84d;
-$ouiCodeBlockTypeShade: #d98b1f;
-$ouiCodeBlockTitleShade: #f2382c;
+$ouiCodeBlockCommentShade: #9E918D;
+$ouiCodeBlockStringShade: #FF9A8B;
+$ouiCodeBlockNameShade: #FF7B72;
+$ouiCodeBlockNumberShade: #F2D479;
+$ouiCodeBlockKeywordShade: #FFB84D;
+$ouiCodeBlockTypeShade: #D98B1F;
+$ouiCodeBlockTitleShade: #F2382C;
 
 // Variations from core
 $ouiTextColor: $ouiColorDarkestShade;
-$ouiTitleColor: #ffffff;
-$ouiTextSubduedColor: #bfb6b3;
-$ouiColorDisabled: #3d3836 !default;
+$ouiTitleColor: #FFF;
+$ouiTextSubduedColor: #BFB6B3;
+$ouiColorDisabled: #3D3836 !default;
 
 // Contrasty text variants
 $ouiColorPrimaryText: makeHighContrastColor($ouiColorPrimary);
