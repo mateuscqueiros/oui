@@ -58,9 +58,17 @@ export const OUI_THEMES: OUI_THEME[] = [
     text: 'v9 Dark',
     value: 'v9-dark',
   },
+  {
+    text: 'Arancia Light',
+    value: 'arancia-light',
+  },
+  {
+    text: 'Arancia Dark',
+    value: 'arancia-dark',
+  },
 ];
 
 /* OUI -> EUI Aliases */
-export interface EUI_THEME extends OUI_THEME {}
+export interface EUI_THEME extends OUI_THEME { }
 export const EUI_THEMES = OUI_THEMES;
 /* End of Aliases */
